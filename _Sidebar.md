@@ -1,11 +1,11 @@
 ### [Home](../wiki)
 
-Architecture
+### Architecture
 * [Technology stack](../wiki/arch-tech-stack)
 * [Diagrams](../wiki/arch-diagrams)
 * [Automation](../wiki/automation)
 
-Testing
+### Testing
 * [Test Plans](../wiki/testing-plans)
 * [Results](../wiki/testing-results)
 
