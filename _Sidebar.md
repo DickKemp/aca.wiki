@@ -1,4 +1,4 @@
-### [Home](../wiki)
+### [Project Home](../wiki)
 
 ### Architecture
 * [Technology stack](../wiki/arch-tech-stack)
