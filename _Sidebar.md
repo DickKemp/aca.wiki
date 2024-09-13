@@ -1,26 +1,29 @@
 # My menu
 * [Home][home]
+
+### Architecture
+
 * [Architecture](../wiki/architecture)
+
+### Testing
 * [Testing](../wiki/testing)
 
-# Status
+### Status
 
-## Sprint 1
-* [Mid Sprint 1](../wiki/sprint1-mid)
-* [End Sprint 1](../wiki/sprint1-end)
+##### Sprint 1
+* [Mid Sprint 1 status](../wiki/mid-sprint1-status)
+* [End Sprint 1 status](../wiki/end-sprint1-status)
 
-## Sprint 2
-* [Mid Sprint 2](../wiki/sprint2-mid)
-* [End Sprint 2](../wiki/sprint2-end)
+#### Sprint 2
+* [Mid Sprint 2 status](../wiki/mid-sprint2-status)
+* [End Sprint 2 status](../wiki/end-sprint2-status)
 
+#### Sprint 3
+* [Mid Sprint 3 status](../wiki/mid-sprint3-status)
+* [End Sprint 3 status](../wiki/end-sprint3-status)
 
-## Sprint 3
-* [Mid Sprint 3](../wiki/sprint3-mid)
-* [End Sprint 3](../wiki/sprint3-end)
-
-
-## Sprint 4
-* [Mid Sprint 4](../wiki/sprint4-mid)
-* [End Sprint 4](../wiki/sprint4-end)
+#### Sprint 4
+* [Mid Sprint 4 status](../wiki/mid-sprint4-status)
+* [End Sprint 4 status](../wiki/end-sprint4-status)
 
 [home]: https://github.com/DickKemp/aca/wiki/Home
