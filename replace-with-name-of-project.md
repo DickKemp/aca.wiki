@@ -1,8 +1,8 @@
 # Project Overview
-<< replace this with your project overview >> 
+<< replace this with a high-level overview of this project >> 
 
 ### Project vision
-<< replace with a description of the project vision >>
+<< replace with a description of the vision of the project >>
 
 ### Project Scope 
 << replace with a description of the project scope - this is what will actually be completed this semester >>
