@@ -1,5 +1,11 @@
-## Project Overview
+# Project Overview
 << replace this with your project overview >> 
+
+### Project vision
+<< replace with a description of the project vision >>
+
+### Project Scope 
+<< replace with a description of the project scope - this is what will actually be completed this semester >>
 
 ## Roles
 - Project Lead: << replace this with first name of person(s) that assume this role >>
@@ -11,11 +17,6 @@
 - UX Designer: << replace this with first name of person(s) that assume this role >>
 - Requirements Engineer: << replace this with first name of person(s) that assume this role >>
 
-## Project vision
-<< replace with a description of the project vision >>
-
-## Project Scope 
-<< replace with a description of the project scope - this is what will actually be completed this semester >>
 
 ## Project Risks
 << replace this with a list of any risks that you see to completing the project scope >>
