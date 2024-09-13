@@ -3,6 +3,7 @@
 Architecture
 * [Technology stack](../wiki/arch-tech-stack)
 * [Diagrams](../wiki/arch-diagrams)
+* [Automation](../wiki/automation)
 
 Testing
 * [Test Plans](../wiki/testing-plans)
