@@ -2,7 +2,7 @@
 
 ### Architecture
 * [Technology stack](../wiki/arch-tech-stack)
-* [Diagrams](../wiki/arch-diagrams)
+* [Architecture Diagrams](../wiki/arch-diagrams)
 * [Automation](../wiki/automation)
 
 ### Testing
