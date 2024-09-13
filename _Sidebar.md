@@ -1,23 +1,26 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Architecture](../wiki/architecture)
+* [Testing](../wiki/testing)
 
-* [User manual][usermanual]
-
-# Sprint Status
+# Status
 
 ## Sprint 1
-* [Mid Sprint 1](../wiki/xyz)
-* [End Sprint 1](../wiki/xyz)
+* [Mid Sprint 1](../wiki/sprint1-mid)
+* [End Sprint 1](../wiki/sprint1-end)
 
 ## Sprint 2
-* [Mid Sprint 1](../wiki/xyz)
-* [End Sprint 1](../wiki/xyz)
+* [Mid Sprint 2](../wiki/sprint2-mid)
+* [End Sprint 2](../wiki/sprint2-end)
 
-* [XYZ Page](../wiki/xyz)
-* [XYZ Page](../wiki/xyz)
-* [XYZ Page](../wiki/xyz)
+
+## Sprint 3
+* [Mid Sprint 3](../wiki/sprint3-mid)
+* [End Sprint 3](../wiki/sprint3-end)
+
+
+## Sprint 4
+* [Mid Sprint 4](../wiki/sprint4-mid)
+* [End Sprint 4](../wiki/sprint4-end)
+
 [home]: https://github.com/DickKemp/aca/wiki/Home
-[techdocs]: https://github.com/DickKemp/aca/wiki/Technical-documentation
-[usermanual]: https://github.com/DickKemp/aca/wiki/User-manual
