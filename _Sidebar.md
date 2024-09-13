@@ -1,8 +1,12 @@
-[Home][home]
+### [Home](../wiki/Home)
 
-[Architecture](../wiki/architecture)
+Architecture
+[Technology stack](../wiki/arch-tech-stack)
+[Diagrams](../wiki/arch-diagrams)
 
-[Testing](../wiki/testing)
+Testing
+[Test Plans](../wiki/testing-plans)
+[Results](../wiki/testing-results)
 
 ### Status
 
@@ -22,4 +26,3 @@
 * [Mid Sprint 4 status](../wiki/mid-sprint4-status)
 * [End Sprint 4 status](../wiki/end-sprint4-status)
 
-[home]: https://github.com/DickKemp/aca/wiki/Home
