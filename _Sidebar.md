@@ -1,12 +1,9 @@
 # My menu
 * [Home][home]
 
-### Architecture
+### [Architecture](../wiki/architecture)
 
-* [Architecture](../wiki/architecture)
-
-### Testing
-* [Testing](../wiki/testing)
+### [Testing](../wiki/testing)
 
 ### Status
 
