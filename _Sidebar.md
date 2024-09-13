@@ -1,12 +1,12 @@
 ### [Home](../wiki/Home)
 
 Architecture
-[Technology stack](../wiki/arch-tech-stack)
-[Diagrams](../wiki/arch-diagrams)
+* [Technology stack](../wiki/arch-tech-stack)
+* [Diagrams](../wiki/arch-diagrams)
 
 Testing
-[Test Plans](../wiki/testing-plans)
-[Results](../wiki/testing-results)
+* [Test Plans](../wiki/testing-plans)
+* [Results](../wiki/testing-results)
 
 ### Status
 
