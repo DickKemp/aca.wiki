@@ -1,9 +1,8 @@
-# My menu
-* [Home][home]
+[Home][home]
 
-### [Architecture](../wiki/architecture)
+[Architecture](../wiki/architecture)
 
-### [Testing](../wiki/testing)
+[Testing](../wiki/testing)
 
 ### Status
 
